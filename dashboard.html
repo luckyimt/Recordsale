@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Record</title>
+    <link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+
+
+<div class="card">
+    <h3>⚠ Low Stock Alerts</h3>
+    <div id="alerts"></div>
+</div>
+
+<div class="card">
+    <h3>Total Profit</h3>
+    <h2>$<span id="profit">0</span></h2>
+</div>
+
+
+<div class="card">
+    <h3>Ingredient Usage</h3>
+    <canvas id="ingredientChart"></canvas>
+</div>
+
+
+
+<h2>Sales Analytics</h2>
+
+<canvas id="salesChart"></canvas>
+<canvas id="employeeChart" style="margin-top:30px;"></canvas>
+
+<script src="dashboard.js"></script>
+
+
+
+</body>
+</html>

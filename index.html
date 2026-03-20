@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Record</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="sales-form">
+
+    <h2>Sales Record</h2>
+    <h3>Total: $<span id="total">0</span></h3>
+    <!-- DATE -->
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <!-- SHIFT -->
+    <label>Shift</label>
+    <select id="shift">
+        <option>Morning</option>
+        <option>Afternoon</option>
+        <option>Night</option>
+    </select>
+
+    <!-- EMPLOYEE -->
+    <label>Employee</label>
+    <select id="employee">
+        <option>Anna</option>
+        <option>John</option>
+        <option>Lisa</option>
+    </select>
+
+    <!-- OPEN / CLOSE TIME -->
+    <label>Open Time</label>
+    <input type="time" id="openTime">
+
+    <label>Close Time</label>
+    <input type="time" id="closeTime">
+
+    <!-- ITEMS -->
+    <h3>Items Sold</h3>
+    <div id="itemsContainer"></div>
+    <button onclick="addItem()">+ Add Item</button>
+
+    <!-- HOT DRINK INGREDIENTS -->
+    <h3>Hot Drink Ingredients</h3>
+    <div id="ingredients"></div>
+
+    <!-- BAKERIES -->
+    <h3>Bakeries</h3>
+    <div id="bakeries"></div>
+
+    <button onclick="submitSale()">Submit</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

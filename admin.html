@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Record</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+
+<h2>Admin Config</h2>
+
+<textarea id="configEditor" style="width:100%; height:300px;"></textarea>
+
+<button onclick="saveConfig()">Save</button>
+
+<script>
+fetch('/config')
+.then(res => res.json())
+.then(data => {
+    document.getElementById('configEditor').value =
+        JSON.stringify(data, null, 2);
+});
+
+function saveConfig(){
+
+    fetch('/save-config', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: document.getElementById('configEditor').value
+    })
+    .then(()=> alert("Updated"));
+}
+</script>

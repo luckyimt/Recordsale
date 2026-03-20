@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Latte",
+      "category": "drink",
+      "price": 3.50,
+      "ingredients": ["Milk", "Coffee Bean"],
+      "stock": 100
+    },
+    {
+      "id": 2,
+      "name": "Cappuccino",
+      "category": "drink",
+      "price": 3.00,
+      "ingredients": ["Milk", "Coffee Bean"],
+      "stock": 100
+    },
+    {
+      "id": 3,
+      "name": "Green Tea",
+      "category": "drink",
+      "price": 2.50,
+      "ingredients": ["Green Tea"],
+      "stock": 100
+    },
+    {
+      "id": 4,
+      "name": "Croissant",
+      "category": "bakery",
+      "price": 2.20,
+      "ingredients": [],
+      "stock": 50
+    },
+    {
+      "id": 5,
+      "name": "Muffin",
+      "category": "bakery",
+      "price": 2.80,
+      "ingredients": [],
+      "stock": 50
+    }
+  ]
+}
+
+{
+  "ingredients": [
+    {"id": 1, "name": "Sugar"},
+    {"id": 2, "name": "Milk"},
+    {"id": 3, "name": "Green Tea"},
+    {"id": 4, "name": "Coffee Bean"},
+    {"id": 5, "name": "Caramel"}
+  ]
+}
+
+
+{
+  "bakeries": [
+    {"id": 1, "name": "Croissant"},
+    {"id": 2, "name": "Muffin"},
+    {"id": 3, "name": "Donut"},
+    {"id": 4, "name": "Bagel"},
+    {"id": 5, "name": "Cake"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Latte",
+      "price": 3.5,
+      "stock": 100,
+      "ingredients": {
+        "Milk": 1,
+        "Coffee Bean": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "Green Tea",
+      "price": 2.5,
+      "stock": 80,
+      "ingredients": {
+        "Green Tea": 1
+      }
+    }
+  ],
+
+}
+
+
+
+{
+  "items": [
+    {
+      "name": "Latte",
+      "price": 3.5,
+      "cost": 1.5,
+      "stock": 100,
+      "ingredients": {
+        "Milk": 1,
+        "Coffee Bean": 1
+      }
+    },
+    {
+      "name": "Green Tea",
+      "price": 2.5,
+      "cost": 0.8,
+      "stock": 80,
+      "ingredients": {
+        "Green Tea": 1
+      }
+    }
+  ]
+}
